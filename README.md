@@ -28,10 +28,6 @@ A university database project developed using Microsoft SQL Server for managing 
 1. Execute `library.sql`.
 2. Execute `queries.sql`.
 
-## Database Diagram
-
-![ER Diagram](ER-diagram.png)
-
 ## Author
 
 Steliyan Markov
